@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serpentone, monitoraggio economico-operativo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cpath%20d%3D%22M5%209h9v8h8v8h8v8h8v6h5v4H5z%22%20fill%3D%22%23e6e6e1%22/%3E%3Cpath%20d%3D%22M5%209h9v8h8v8h8v8h8v6h5%22%20fill%3D%22none%22%20stroke%3D%22%231b1c1d%22%20stroke-width%3D%222.6%22%20stroke-linejoin%3D%22miter%22/%3E%3Cpath%20d%3D%22M3%2045c3-3%206-3%209%200s6%203%209%200%206-3%209%200%206%203%209%200%206-3%206-3%22%20fill%3D%22none%22%20stroke%3D%22%231f6fb2%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2237.5%22%20y%3D%225%22%20width%3D%225%22%20height%3D%225%22%20fill%3D%22%23b5432f%22/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="foglio">
+<header>
+  <div class="testata">
+    <div class="titolo">
+      <!-- marchio: il profilo della scala che scende alla spiaggia dei Maronti; il quadrato in mattone è la data di analisi -->
+      <svg class="marchio" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 9h9v8h8v8h8v8h8v6h5v4H5z" fill="#e6e6e1"/><path d="M5 9h9v8h8v8h8v8h8v6h5" fill="none" stroke="#1b1c1d" stroke-width="2.6"/><path d="M3 45c3-3 6-3 9 0s6 3 9 0 6-3 9 0 6 3 9 0 6-3 6-3" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-linecap="round"/><rect x="37.5" y="5" width="5" height="5" fill="#b5432f"/></svg>
+      <h1>Serpentone, monitoraggio della commessa</h1>
+      <p id="sottotitolo">Coget S.r.l. per il Comune di Barano d'Ischia, messa in sicurezza della scala di accesso alla spiaggia dei Maronti</p>
+      <p class="fonte-dati" id="fonte-dati">Caricamento…</p>
+    </div>
+    <div class="cartiglio" id="cartiglio" aria-label="Cartiglio della commessa"></div>
+  </div>
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-scheda="produzione">Produzione e mezzi</button>
+    <button role="tab" aria-selected="false" data-scheda="commessa">Commessa</button>
+    <button role="tab" aria-selected="false" data-scheda="sostenibilita">Sostenibilità e persone</button>
+    <button role="tab" aria-selected="false" data-scheda="anomalie">Anomalie <span id="n-anomalie"></span></button>
+    <button role="tab" aria-selected="false" data-scheda="rapportino">Nuovo rapportino</button>
+  </nav>
+</header>
+
+<div class="filtri">
+  <label>Data di analisi <span class="con-badge"><input type="date" id="f-al"><span class="badge-proiezione" id="badge-proiezione" hidden title="data successiva all'ultimo rapportino reale">proiezione</span></span></label>
+  <label>Periodo
+    <span class="segmenti" id="f-periodo">
+      <button aria-pressed="true" data-giorni="">dalla ripresa</button><button aria-pressed="false" data-giorni="30">ultimi 30 giorni</button><button aria-pressed="false" data-giorni="7">ultima settimana</button>
+    </span>
+  </label>
+  <label>Mezzo <select id="f-mezzo"><option value="">tutti</option></select></label>
+  <label>Voce di computo <select id="f-voce"><option value="">tutte</option></select></label>
+</div>
+
+<main>
+  <!-- ======================================================= PRODUZIONE E MEZZI -->
+  <section class="scheda" id="s-produzione">
+    <div class="griglia">
+      <div class="tessera c3" id="t-k01"></div>
+      <div class="tessera c3" id="t-k04"></div>
+      <div class="tessera c3" id="t-k05"></div>
+      <div class="tessera c3" id="t-k06"></div>
+      <div class="riquadro c8">
+        <h2><span class="kpi-codice">KPI 1</span>Produzione giornaliera<small>valore a prezzi di contratto</small></h2>
+        <div class="grafico" id="g-produzione"></div>
+      </div>
+      <div class="riquadro c4">
+        <h2><span class="kpi-codice">KPI 5</span>Costo dei fermi per causale</h2>
+        <p class="sotto" id="fermi-sotto"></p>
+        <div class="grafico" id="g-fermi"></div>
+      </div>
+      <div class="riquadro c12">
+        <h2><span class="kpi-codice">KPI 2</span>Produttività e costo unitario per voce<small>squadra Coget; l'indice confronta la produttività reale con lo standard dell'analisi prezzi</small></h2>
+        <div id="tab-voci"></div>
+      </div>
+      <div class="riquadro c12">
+        <h2><span class="kpi-codice">KPI 3, 6, 11</span>Mezzi: saturazione, consumi e costo<small id="k11-sintesi"></small></h2>
+        <p class="sotto">Costo orario della macchina in funzione, senza conducente, dal prezzario regionale (come nelle analisi prezzi del computo); il conducente è già nelle ore della squadra. Il carburante si conta sui litri effettivi, al prezzo medio nazionale.</p>
+        <div id="tab-mezzi"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= COMMESSA -->
+  <section class="scheda" id="s-commessa" hidden>
+    <div class="griglia">
+      <div class="riquadro c12">
+        <h2><span class="kpi-codice">KPI 10</span>Linea del tempo della commessa</h2>
+        <p class="sotto">Tratto pieno: giornate reali. Trama: proiezione. Linea sottile: fine dei lavori stimata con l'indice dei tempi alla data di analisi. La quota in fondo misura la distanza dal termine del contratto.</p>
+        <div class="grafico" id="g-tempo"></div>
+      </div>
+      <div class="tessera c3" id="t-spi"></div>
+      <div class="tessera c3" id="t-margine"></div>
+      <div class="tessera c3" id="t-finire"></div>
+      <div class="tessera c3" id="t-fine"></div>
+      <div class="riquadro c12">
+        <h2><span class="kpi-codice">KPI 9</span>La scalinata dell'avanzamento<small>attività del cronoprogramma alla data di analisi</small></h2>
+        <p class="sotto">Ogni gradino è un'attività, in ordine di inizio; la larghezza è il suo peso sui lavori residui alla ripresa. La parte piena è il lavoro eseguito, la tacca dove dovrebbe essere secondo il programma.</p>
+        <div class="grafico" id="g-scala"></div>
+      </div>
+      <div class="riquadro c8">
+        <h2><span class="kpi-codice">KPI 9</span>Valore pianificato, valore prodotto e costi effettivi<small>cumulati dalla ripresa</small></h2>
+        <div class="grafico" id="g-ev"></div>
+      </div>
+      <div class="riquadro c4">
+        <h2><span class="kpi-codice">KPI 9</span>Indici di tempo e di costo</h2>
+        <div class="grafico" id="g-indici"></div>
+      </div>
+      <div class="riquadro c12">
+        <h2><span class="kpi-codice">KPI 8</span>Andamento dei costi di produzione per mese<small>costi diretti, esclusi i costi generali</small></h2>
+        <div class="grafico" id="g-costi"></div>
+        <details class="dettagli"><summary>Vedi la tabella dei costi</summary><div id="tab-costi"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= SOSTENIBILITÀ, PERSONE E DATI -->
+  <section class="scheda" id="s-sostenibilita" hidden>
+    <div class="griglia">
+      <div class="tessera c3" id="t-k12"></div>
+      <div class="tessera c3" id="t-k13"></div>
+      <div class="tessera c3" id="t-k14"></div>
+      <div class="tessera c3" id="t-k15"></div>
+      <div class="riquadro c6">
+        <h2><span class="kpi-codice">KPI 12</span>Rifiuti per destinazione<small>esclusi terre e rocce (EER 17 05 04)</small></h2>
+        <div class="grafico" id="g-rifiuti"></div>
+        <div id="tab-rifiuti"></div>
+      </div>
+      <div class="riquadro c6">
+        <h2><span class="kpi-codice">KPI 14, 15</span>Sicurezza e fattore umano<small>andamento settimanale, valori cumulati</small></h2>
+        <div class="grafico" id="g-persone"></div>
+      </div>
+      <div class="riquadro c12">
+        <h2>Eventi di sicurezza e quasi incidenti</h2>
+        <p class="sotto">Registrati nel rapportino digitale (UC2), senza nomi: evidenza per il sistema di gestione della salute e sicurezza dell'impresa.</p>
+        <div id="tab-eventi"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= ANOMALIE -->
+  <section class="scheda" id="s-anomalie" hidden>
+    <div class="riquadro">
+      <h2>Anomalie aperte fino alla data di analisi</h2>
+      <p class="sotto">Guasti, eventi di sicurezza, consumi fuori soglia, giorni lavorativi senza rapportino, manutenzioni in scadenza, indicatori che passano in rosso.</p>
+      <div id="tab-anomalie"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================= NUOVO RAPPORTINO -->
+  <section class="scheda" id="s-rapportino" hidden>
+    <div class="riquadro">
+      <h2>Rapportino giornaliero digitale<small>salvato in un'unica transazione</small></h2>
+      <p class="sotto">Sostituisce il modulo cartaceo: ogni ora è collegata a una voce di computo, l'unità di misura è quella della voce, le giornate perse si registrano con la causale.</p>
+      <form id="modulo" class="modulo"></form>
+      <div class="esito" id="esito"></div>
+    </div>
+  </section>
+</main>
+<footer>Prototipo PW 30. Dati reali pseudonimizzati fino all'ultimo rapportino reale, poi proiezione dichiarata. Grafici SVG scritti senza librerie esterne.</footer>
+</div>
+<script src="grafici.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

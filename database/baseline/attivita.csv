@@ -1,0 +1,15 @@
+numero,codice,descrizione,inizio_previsto,fine_prevista
+1,A,Installazione cantiere,2026-11-04,2026-11-06
+2,B,Demolizioni,2026-11-07,2026-12-23
+3,C,Scavi,2026-12-03,2026-12-23
+4,D,Spostamento sottoservizi,2026-12-21,2026-12-25
+5,E,Predisposizione impianti,2026-12-23,2027-01-07
+6,F,Realizzazione vasca di monte,2026-12-26,2027-02-11
+7,G,Ripristino tratti ammalorati del canale e del percorso,2027-02-01,2027-04-04
+8,H,Pulizia fondo canale,2026-12-24,2027-03-17
+9,I,Ripristino soletta di chiusura del canale,2027-03-18,2027-05-04
+10,H,Opere di finitura,2027-04-29,2027-06-30
+11,I,"Ringhiere, cancelli, opere in ferro",2027-06-21,2027-07-06
+12,H,Posizionamento scogli a valle,2027-07-07,2027-07-08
+13,I,Smobilizzo del cantiere,2027-07-09,2027-07-13
+14,V,Lavorazioni di variante (distribuite sul periodo),2026-11-07,2027-07-08

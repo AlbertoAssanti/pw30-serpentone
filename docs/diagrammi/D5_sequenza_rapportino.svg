@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="474" viewBox="0 0 640 474">
+<title>D5 – Sequenza del rapportino</title>
+<rect width="640" height="474" fill="#ffffff"/>
+<defs>
+<marker id="pn" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L10,5 L0,9 z" fill="#141414"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L9.5,5 L1,9" fill="none" stroke="#5c5c5c" stroke-width="1.2"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L9.5,5 L1,9" fill="none" stroke="#b0201a" stroke-width="1.2"/></marker>
+</defs>
+<text x="320.0" y="28.0" font-family="TeX Gyre Schola" font-size="15" font-weight="400" font-style="italic" fill="#141414" text-anchor="middle">Orario grafico di un rapportino</text>
+<text x="320.0" y="43.0" font-family="TeX Gyre Schola" font-size="8.4" font-weight="400" fill="#5c5c5c" text-anchor="middle">diagramma di sequenza UML tracciato come il grafico della marcia dei treni di Ibry</text>
+<line x1="128.0" y1="202.0" x2="128.0" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="157.3" y1="202.0" x2="157.3" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="186.6" y1="202.0" x2="186.6" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="215.9" y1="202.0" x2="215.9" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="245.2" y1="202.0" x2="245.2" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="274.5" y1="202.0" x2="274.5" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="303.8" y1="202.0" x2="303.8" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="333.1" y1="202.0" x2="333.1" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="362.4" y1="202.0" x2="362.4" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="391.6" y1="202.0" x2="391.6" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="420.9" y1="202.0" x2="420.9" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="450.2" y1="202.0" x2="450.2" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="479.5" y1="202.0" x2="479.5" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="508.8" y1="202.0" x2="508.8" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="538.1" y1="202.0" x2="538.1" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="567.4" y1="202.0" x2="567.4" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="596.7" y1="202.0" x2="596.7" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="626.0" y1="202.0" x2="626.0" y2="422.0" stroke="#cfcfcf" stroke-width="0.45"/>
+<line x1="128.0" y1="202.0" x2="626.0" y2="202.0" stroke="#141414" stroke-width="0.9"/>
+<line x1="128.0" y1="422.0" x2="626.0" y2="422.0" stroke="#141414" stroke-width="0.9"/>
+<line x1="128.0" y1="226.0" x2="626.0" y2="226.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="225.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Capocantiere</text>
+<text x="119.0" y="235.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">attore</text>
+<line x1="128.0" y1="262.0" x2="626.0" y2="262.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="261.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Browser</text>
+<text x="119.0" y="271.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">modulo rapportino</text>
+<line x1="128.0" y1="298.0" x2="626.0" y2="298.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="297.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Server</text>
+<text x="119.0" y="307.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">API REST</text>
+<line x1="128.0" y1="334.0" x2="626.0" y2="334.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="333.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Modulo KPI</text>
+<text x="119.0" y="343.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">kpi.py</text>
+<line x1="128.0" y1="370.0" x2="626.0" y2="370.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="369.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Modulo anomalie</text>
+<text x="119.0" y="379.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">anomalie.py</text>
+<line x1="128.0" y1="406.0" x2="626.0" y2="406.0" stroke="#141414" stroke-width="0.6" stroke-dasharray="1 2.2"/>
+<text x="119.0" y="405.5" font-family="TeX Gyre Schola" font-size="9.2" font-weight="700" fill="#141414" text-anchor="end">Database</text>
+<text x="119.0" y="415.5" font-family="TeX Gyre Schola" font-size="7.9" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="end">SQLite</text>
+<rect x="208.6" y="231.0" width="372.0" height="184.0" fill="none" stroke="#141414" stroke-width="0.9"/>
+<line x1="289.1" y1="231.0" x2="289.1" y2="415.0" stroke="#141414" stroke-width="0.8" stroke-dasharray="4 2.5"/>
+<text x="212.6" y="242.0" font-family="TeX Gyre Schola" font-size="9" font-weight="700" font-style="italic" fill="#141414" text-anchor="start">alt</text>
+<text x="212.6" y="253.0" font-family="TeX Gyre Schola" font-size="8.2" font-weight="400" font-style="italic" fill="#b0201a" text-anchor="start">[dati non validi]</text>
+<text x="293.1" y="253.0" font-family="TeX Gyre Schola" font-size="8.2" font-weight="400" font-style="italic" fill="#141414" text-anchor="start">[dati validi]</text>
+<line x1="157.3" y1="262" x2="596.7" y2="262" stroke="#141414" stroke-width="4.2" stroke-linecap="butt"/>
+<line x1="186.6" y1="298" x2="567.4" y2="298" stroke="#141414" stroke-width="4.2" stroke-linecap="butt"/>
+<line x1="333.1" y1="406" x2="347.7" y2="406" stroke="#141414" stroke-width="6.5" stroke-linecap="butt"/>
+<line x1="391.6" y1="334" x2="450.2" y2="334" stroke="#141414" stroke-width="4.2" stroke-linecap="butt"/>
+<line x1="420.9" y1="406" x2="435.6" y2="406" stroke="#141414" stroke-width="6.5" stroke-linecap="butt"/>
+<line x1="479.5" y1="370" x2="538.1" y2="370" stroke="#141414" stroke-width="4.2" stroke-linecap="butt"/>
+<line x1="508.8" y1="406" x2="523.5" y2="406" stroke="#141414" stroke-width="6.5" stroke-linecap="butt"/>
+<line x1="128.0" y1="226.0" x2="157.3" y2="262.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(137.5,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">1</tspan><tspan dx="4">compila il rapportino</tspan></text>
+<line x1="157.3" y1="262.0" x2="186.6" y2="298.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(166.8,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2</tspan><tspan dx="4">POST /api/rapportini</tspan></text>
+<path d="M188.6,300.0 c 3,17 22.0,17 23.4,2" fill="none" stroke="#141414" stroke-width="1.15" marker-end="url(#pn)"/>
+<text transform="translate(196.1,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.1</tspan><tspan dx="4">controlla ore, voci,</tspan></text>
+<text transform="translate(206.1,180.4) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414">mezzi e fermi</text>
+<line x1="233.5" y1="298.0" x2="268.6" y2="262.0" stroke="#b0201a" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ar)"/>
+<text transform="translate(243.0,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#b0201a" font-style="italic">400, campo da correggere</text>
+<line x1="303.8" y1="298.0" x2="333.1" y2="406.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(313.3,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.2</tspan><tspan dx="4">INSERT rapportino, presenze,</tspan></text>
+<text transform="translate(323.3,180.2) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414">produzione, mezzi, fermi</text>
+<line x1="347.7" y1="406.0" x2="377.0" y2="298.0" stroke="#5c5c5c" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ag)"/>
+<text transform="translate(357.2,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">transazione confermata:</text>
+<text transform="translate(367.2,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">entra tutto o niente</text>
+<line x1="377.0" y1="298.0" x2="391.6" y2="334.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(386.5,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.3</tspan><tspan dx="4">calcola i costi,</tspan></text>
+<text transform="translate(396.5,180.2) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414">aggiorna lo storico</text>
+<line x1="406.3" y1="334.0" x2="420.9" y2="406.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(415.8,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.3.1</tspan><tspan dx="4">INSERT costo, kpi_valore</tspan></text>
+<line x1="450.2" y1="334.0" x2="464.9" y2="298.0" stroke="#5c5c5c" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ag)"/>
+<text transform="translate(459.7,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">KPI e semafori</text>
+<line x1="464.9" y1="298.0" x2="479.5" y2="370.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(489.0,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.4</tspan><tspan dx="4">controlla soglie e coerenze</tspan></text>
+<line x1="494.2" y1="370.0" x2="508.8" y2="406.0" stroke="#141414" stroke-width="1.3" marker-end="url(#pn)"/>
+<text transform="translate(518.3,196) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414"><tspan font-weight="700">2.4.1</tspan><tspan dx="4">INSERT anomalia, solo se</tspan></text>
+<text transform="translate(528.3,173.3) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#141414">un controllo fallisce</text>
+<line x1="538.1" y1="370.0" x2="552.8" y2="298.0" stroke="#5c5c5c" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ag)"/>
+<text transform="translate(547.6,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">anomalie rilevate</text>
+<line x1="567.4" y1="298.0" x2="582.1" y2="262.0" stroke="#5c5c5c" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ag)"/>
+<text transform="translate(576.9,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">201, creato, con le anomalie</text>
+<line x1="596.7" y1="262.0" x2="626.0" y2="226.0" stroke="#5c5c5c" stroke-width="0.95" stroke-dasharray="3.2 2.2" marker-end="url(#ag)"/>
+<text transform="translate(606.2,196.0) rotate(-90)" font-family="TeX Gyre Schola" font-size="8.3" fill="#5c5c5c" font-style="italic">conferma e avvisi</text>
+<text x="320.0" y="444.0" font-family="TeX Gyre Schola" font-size="8.1" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="middle">Ogni riga è un componente e il tempo scorre verso destra; le linee oblique sono i messaggi, che richiedono tempo;</text>
+<text x="320.0" y="455.0" font-family="TeX Gyre Schola" font-size="8.1" font-weight="400" font-style="italic" fill="#5c5c5c" text-anchor="middle">i tratti spessi sono le attivazioni, il tratteggio le risposte. Le colonne riportano i passi nell'ordine in cui avvengono.</text>
+</svg>

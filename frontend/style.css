@@ -1,0 +1,185 @@
+/* Dashboard PW 30 – linguaggio "linee" (29/11/2026), lo stesso delle figure della tesi: la mappa delle linee dei dati.
+   Impianto da tavola di cantiere (cornice, cartiglio, scalinata dell'avanzamento) con caratteri e colori nuovi:
+   TeX Gyre Adventor per titoli e numeri, Gillius ADF per il testo; un colore per serie, come le linee della mappa. */
+@font-face { font-family: "Gillius ADF"; src: url("font/GilliusADF-Regular.otf"); font-weight: 400; }
+@font-face { font-family: "Gillius ADF"; src: url("font/GilliusADF-Italic.otf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Gillius ADF"; src: url("font/GilliusADF-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "Adventor"; src: url("font/texgyreadventor-regular.otf"); font-weight: 400; }
+@font-face { font-family: "Adventor"; src: url("font/texgyreadventor-bold.otf"); font-weight: 700; }
+
+:root {
+  --carta: #e9e9e5; --foglio: #ffffff; --inchiostro: #1b1c1d; --grigio: #55595c; --filo: #d4d4cf; --griglia: #ecece8;
+  --petrolio: #1f6fb2; --mattone: #b5432f; --bianco: #ffffff; --zona: #f3f3f1;
+  --s1: #1f6fb2; --s2: #b5432f; --s3: #c98a00; --s4: #7a3f96; --s5: #5b8a1f; --s6: #d0558f;
+  --ok: #2e7d45; --warn: #b07a00; --bad: #b3261e; --na: #8a949b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--inchiostro); font: 14.5px/1.45 "Gillius ADF", system-ui, sans-serif; font-variant-numeric: tabular-nums;
+  font-variant-ligatures: none; background: var(--carta); }
+.foglio { margin: 18px; border: 2.5px solid var(--inchiostro); background: var(--foglio); min-height: calc(100vh - 36px); }
+h1, h2, .tessera .valore { font-family: "Adventor", "Gillius ADF", sans-serif; }
+
+/* testata: titolo a sinistra, cartiglio a destra */
+header { border-bottom: 2.5px solid var(--inchiostro); }
+.testata { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.titolo { padding: 16px 22px 14px 84px; min-width: 0; position: relative; }
+.marchio { position: absolute; left: 22px; top: 16px; width: 48px; height: 48px; }
+.titolo h1 { margin: 0; font-size: 23px; font-weight: 700; letter-spacing: -.2px; }
+.titolo p { margin: 3px 0 0; color: var(--grigio); font-size: 13px; }
+.fonte-dati { margin-top: 8px !important; color: var(--inchiostro) !important; font-size: 12.5px !important; max-width: 680px; }
+.fonte-dati b { font-weight: 700; }
+.fonte-dati .stress { color: var(--bad); }
+.cartiglio { display: grid; grid-template-columns: repeat(3, auto); border-left: 2.5px solid var(--inchiostro); font-size: 12.5px; align-content: start; }
+.cartiglio div { border-left: 1px solid var(--filo); border-bottom: 1px solid var(--filo); padding: 6px 12px; min-width: 150px; }
+.cartiglio div:nth-child(3n+1) { border-left: 0; }
+.cartiglio div:nth-last-child(-n+3) { border-bottom: 0; }
+.cartiglio small { display: block; color: var(--grigio); font-size: 11px; }
+.cartiglio b { font-weight: 700; }
+.cartiglio .proiezione { color: var(--petrolio); }
+.cartiglio .analisi { box-shadow: inset 5px 0 0 var(--mattone); }
+.cartiglio .analisi b { color: var(--mattone); }
+nav { display: flex; gap: 26px; padding: 0 22px; border-top: 1px solid var(--filo); }
+nav button { font: inherit; font-weight: 700; color: var(--grigio); background: none; border: 0; border-bottom: 2px solid transparent;
+  padding: 11px 0 10px; cursor: pointer; }
+nav button { border-bottom-width: 4px; }
+nav button[aria-selected="true"] { color: var(--inchiostro); border-bottom-color: var(--inchiostro); }
+nav button:focus-visible, .filtri :focus-visible, button:focus-visible { outline: 2px solid var(--petrolio); outline-offset: 2px; }
+
+/* filtri di analisi */
+.filtri { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: end; padding: 12px 22px; border-bottom: 1px solid var(--filo); }
+.filtri label { display: flex; flex-direction: column; font-size: 12px; color: var(--grigio); gap: 3px; }
+.filtri input, .filtri select { font: 14px "Gillius ADF", sans-serif; color: var(--inchiostro); padding: 5px 8px; border: 1px solid var(--filo);
+  border-radius: 2px; background: var(--bianco); min-width: 130px; }
+.con-badge { display: inline-flex; gap: 6px; align-items: center; }
+.badge-proiezione { font-size: 12.5px; color: var(--petrolio); font-style: italic; }
+.badge-proiezione[hidden] { display: none; }
+.segmenti { display: inline-flex; border: 1px solid var(--inchiostro); border-radius: 0; overflow: hidden; background: var(--bianco); }
+.segmenti button { font: 13.5px "Gillius ADF", sans-serif; border: 0; background: none; color: var(--grigio); padding: 6px 11px; cursor: pointer; }
+.segmenti button + button { border-left: 1px solid var(--filo); }
+.segmenti button[aria-pressed="true"] { background: var(--inchiostro); color: #fff; }
+
+/* corpo: una griglia di 12 colonne; i riquadri sono porzioni del foglio separate da filetti, non schede */
+main { padding: 0; }
+.scheda[hidden] { display: none; }
+.griglia { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; }
+.c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
+.riquadro, .tessera { padding: 16px 22px 14px; border-bottom: 1px solid var(--filo); border-right: 1px solid var(--filo); min-width: 0; }
+.c12, .riquadro:last-child { border-right: 0; }
+@media (max-width: 1100px) { .c3, .c4 { grid-column: span 6; } .c5, .c6, .c7, .c8 { grid-column: span 12; border-right: 0; } }
+.riquadro h2 { font-size: 15.5px; font-weight: 700; margin: 0 0 2px; letter-spacing: -.1px; }
+.riquadro h2 small { font-family: "Gillius ADF", sans-serif; font-weight: 400; font-style: italic; color: var(--grigio); font-size: 13px; margin-left: 8px; letter-spacing: 0; }
+.riquadro .sotto { color: var(--grigio); font-size: 12.5px; margin: 0 0 8px; max-width: 900px; }
+.kpi-codice { display: inline-block; font-family: "Gillius ADF", sans-serif; font-size: 12px; font-weight: 700; color: var(--mattone);
+  margin-right: 10px; vertical-align: 1px; letter-spacing: 0; }
+
+/* numeri principali: grandi e leggeri, come le quote di un disegno */
+.tessera { position: relative; }
+/* filetto superiore colorato come il semaforo: lo stato si legge anche da lontano (il testo resta accanto) */
+.tessera.sem-verde { box-shadow: inset 0 6px 0 var(--ok); } .tessera.sem-giallo { box-shadow: inset 0 6px 0 var(--warn); }
+.tessera.sem-rosso { box-shadow: inset 0 6px 0 var(--bad); } .tessera.sem-nd { box-shadow: inset 0 6px 0 #c4c4bf; }
+.tessera .kpi-codice { position: absolute; top: 18px; left: 22px; }
+.tessera .valore { font-size: 40px; font-weight: 400; line-height: 1.05; letter-spacing: -1px; margin-top: 24px; font-variant-numeric: proportional-nums; }
+.tessera .valore.eroe { font-size: 52px; }
+.tessera .etichetta { font-size: 14.5px; font-weight: 700; display: block; margin-top: 8px; }
+.tessera .nota { font-size: 13px; color: var(--grigio); margin-top: 2px; }
+.stato { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 700; position: absolute; top: 15px; right: 18px; }
+.stato i { width: 9px; height: 9px; display: inline-block; }
+.stato.verde i { background: var(--ok); border-radius: 50%; } .stato.verde { color: var(--ok); }
+.stato.giallo i { background: var(--warn); transform: rotate(45deg) scale(.85); } .stato.giallo { color: var(--warn); }
+.stato.rosso i { background: var(--bad); } .stato.rosso { color: var(--bad); }
+.stato.nd i { background: var(--na); border-radius: 50%; opacity: .55; } .stato.nd { color: var(--na); }
+
+/* grafici */
+.grafico { width: 100%; position: relative; }
+.grafico svg { display: block; width: 100%; height: auto; overflow: visible; font-family: "Gillius ADF", sans-serif; }
+.legenda { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12.5px; color: var(--inchiostro); margin: 4px 0 6px; }
+.legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda i { width: 16px; height: 5px; border-radius: 0; display: inline-block; }
+.legenda i.linea { height: 3px; width: 18px; border-radius: 2px; }
+.legenda i.tratteggio { background: repeating-linear-gradient(90deg, var(--grigio) 0 4px, transparent 4px 7px) !important; height: 2px; width: 16px; }
+.legenda i.trama { background: repeating-linear-gradient(45deg, var(--petrolio) 0 1.5px, transparent 1.5px 4px) !important; border: 1px solid var(--petrolio); }
+.legenda i.tacca { width: 3px; height: 14px; border-radius: 0; }
+.suggerimento { position: fixed; pointer-events: none; background: var(--inchiostro); color: #fff; font-size: 12.5px; padding: 7px 9px; border-radius: 2px;
+  z-index: 10; max-width: 300px; line-height: 1.35; }
+.suggerimento b { font-weight: 700; }
+.suggerimento .riga { display: flex; align-items: center; gap: 6px; }
+.suggerimento .riga i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+.nota-scala { font-size: 12px; color: var(--grigio); margin: 6px 0 0; }
+
+/* tabelle */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; font-weight: 700; color: var(--grigio); font-size: 12.5px; border-bottom: 2px solid var(--inchiostro); padding: 6px 8px; }
+td { border-bottom: 1px solid var(--griglia); padding: 6px 8px; vertical-align: middle; }
+td.n, th.n { text-align: right; }
+tr:hover td { background: var(--zona); }
+.barretta { height: 8px; background: var(--griglia); border-radius: 0; position: relative; min-width: 80px; }
+.barretta b { position: absolute; left: 0; top: 0; bottom: 0; }
+.barretta .rif { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--inchiostro); }
+.pill { font-size: 12.5px; font-style: italic; color: var(--grigio); white-space: nowrap; }
+.pill.sim { color: var(--petrolio); }
+button.azione { font: 13px "Gillius ADF", sans-serif; border: 1px solid var(--inchiostro); background: var(--bianco); border-radius: 0; padding: 3px 9px; cursor: pointer; color: var(--inchiostro); }
+button.azione:hover { border-color: var(--inchiostro); }
+.vuoto { color: var(--grigio); font-style: italic; padding: 10px 0; }
+.dettagli summary { cursor: pointer; color: var(--petrolio); font-size: 12.5px; margin-top: 6px; }
+footer { color: var(--grigio); font-size: 12px; padding: 12px 22px 16px; }
+
+/* modulo del rapportino: una colonna sul telefono, campi da 44 px per l'uso con i guanti o all'aperto */
+.filtri[hidden] { display: none; }
+.modulo fieldset { border: 1px solid var(--filo); border-radius: 0; padding: 8px 12px 12px; margin: 0 0 12px; min-width: 0; background: var(--bianco); }
+.modulo fieldset[hidden], .modulo [hidden] { display: none !important; }
+.modulo legend { font-size: 14px; font-weight: 700; padding: 0 4px; }
+.modulo label { display: flex; flex-direction: column; font-size: 12px; color: var(--grigio); gap: 3px; min-width: 0; }
+.modulo input, .modulo select { font: 14.5px "Gillius ADF", sans-serif; color: var(--inchiostro); padding: 6px 8px; border: 1px solid var(--filo); border-radius: 2px; background: var(--bianco); width: 100%; min-width: 0; }
+.modulo input:focus, .modulo select:focus { outline: 2px solid var(--petrolio); outline-offset: -1px; }
+.campi { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 14px; }
+.campi .largo { grid-column: span 2; }
+.spunta { flex-direction: row !important; align-items: center; gap: 8px !important; font-size: 13.5px !important; color: var(--inchiostro) !important; align-self: end; padding-bottom: 6px; }
+.squadra { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 14px; }
+.squadra span { color: var(--inchiostro); font-size: 13px; } .squadra small { color: var(--grigio); }
+.barra-mod { display: flex; gap: 8px; margin: 2px 0 10px; }
+.righe { display: flex; flex-direction: column; gap: 10px; }
+.riga-mod { display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr) minmax(0, 1fr) 34px; gap: 8px 12px; align-items: end; }
+.riga-mod .solo-mezzo { grid-column: 1 / span 1; }
+.con-unita { display: flex; align-items: center; gap: 6px; } .con-unita em { font-style: normal; color: var(--grigio); font-size: 12.5px; min-width: 26px; }
+button.togli { font: 18px/1 "Gillius ADF", sans-serif; width: 34px; height: 34px; border: 1px solid var(--filo); background: var(--bianco); border-radius: 2px; color: var(--grigio); cursor: pointer; }
+button.togli:hover { color: var(--bad); border-color: var(--bad); }
+button.aggiungi { margin-top: 10px; color: var(--petrolio); border-style: dashed; }
+button.primaria { font-size: 14.5px; padding: 9px 20px; background: var(--inchiostro); color: #fff; border-color: var(--inchiostro); }
+button.primaria:hover { background: #2d3e49; }
+.controllo { font-size: 12.5px; color: var(--grigio); margin: 8px 0 0; } .controllo.errore { color: var(--bad); font-weight: 700; }
+.esito { margin-top: 10px; font-size: 13.5px; }
+.esito.ok { color: var(--ok); } .esito.errore { color: var(--bad); }
+.esito ul { margin: 4px 0 0; padding-left: 18px; color: var(--warn); }
+.modulo .spunta input { width: 22px; height: 22px; min-height: 0; flex: none; padding: 0; accent-color: var(--inchiostro); }
+
+/* telefono e tablet piccolo: il foglio perde la cornice, il cartiglio va sotto il titolo su due colonne */
+@media (max-width: 700px) {
+  body { background: var(--carta); }
+  .foglio { margin: 0; border: 0; }
+  .testata { grid-template-columns: 1fr; }
+  .titolo { padding: 12px 14px 10px 62px; } .marchio { left: 12px; top: 12px; width: 38px; height: 38px; } .titolo h1 { font-size: 17px; } .titolo p { font-size: 12px; }
+  .cartiglio { grid-template-columns: 1fr 1fr; border-left: 0; border-top: 1px solid var(--filo); }
+  .cartiglio div { min-width: 0; border-left: 0 !important; border-bottom: 1px solid var(--filo) !important; }
+  .cartiglio div:nth-child(2n) { border-left: 1px solid var(--filo) !important; }
+  nav { overflow-x: auto; scrollbar-width: none; gap: 18px; padding: 0 14px; } nav::-webkit-scrollbar { display: none; }
+  nav button { white-space: nowrap; flex: 0 0 auto; padding: 11px 0; }
+  .filtri { padding: 10px 14px; gap: 10px 12px; }
+  .filtri label { flex: 1 1 140px; } .filtri input, .filtri select { min-width: 0; width: 100%; }
+  .segmenti { overflow-x: auto; max-width: 100%; } .segmenti button { white-space: nowrap; }
+  .c3, .c4, .c5, .c6, .c7, .c8 { grid-column: span 12; border-right: 0; }
+  .riquadro, .tessera { padding: 12px 14px; }
+  .tessera .valore.eroe { font-size: 42px; }
+  .riquadro table { display: block; overflow-x: auto; white-space: nowrap; }
+  .campi { grid-template-columns: 1fr 1fr; } .campi .largo { grid-column: 1 / -1; }
+  .riga-mod { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 40px; background: var(--carta); border: 1px solid var(--filo); padding: 8px; }
+  .riga-mod .largo, .riga-mod .solo-mezzo { grid-column: 1 / -1; }
+  .riga-mod .togli { grid-column: 3; grid-row: 2; }
+  .squadra { grid-template-columns: 1fr 1fr; }
+  .modulo input, .modulo select { font-size: 16px; min-height: 44px; }         /* 16 px: il telefono non ingrandisce la pagina */
+  button.togli { width: 40px; height: 44px; }
+  .barra-mod .azione, button.aggiungi { min-height: 40px; font-size: 13.5px; }
+  .invio { position: sticky; bottom: 0; background: linear-gradient(transparent, var(--carta) 30%); padding: 14px 0 10px; }
+  .invio .primaria { width: 100%; min-height: 48px; font-size: 16px; }
+}
+@media print { body { background: #fff; } .foglio { margin: 0; } .filtri, nav { display: none; } }

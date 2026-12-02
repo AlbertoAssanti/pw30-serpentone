@@ -1,0 +1,8 @@
+codice,descrizione,tipo,titolo,costo_orario_riferimento,fonte_costo,consumo_orario_scheda,telematica
+MEZ-STRALIS,Iveco Stralis 26 t con gru,autocarro con gru,proprieta,71.46,"Regione Siciliana 2024, AT24_N55 autocarro 26 t con gru, senza operatore (controllo: Campania AT.E.01.004 autocarro 40-120 q con gru 70,12)",10.0,1
+MEZ-DAILY,"Iveco Daily 3,5 t",autocarro leggero,proprieta,36.71,"Prezzario Campania, AT.E.01.001 autocarro di portata 1500 kg",3.0,1
+MEZ-DAILYGRU,"Iveco Daily 3,5 t con gru e ribaltabile",autocarro leggero,proprieta,49.7,"Prezzario Campania, AT.E.01.018 autocarro a cassone fisso con gruetta",3.5,1
+MEZ-JCB48Z,JCB 48Z con martello demolitore,"miniescavatore 4,8 t",proprieta,32.54,"Prezzario Campania, AT.E.01.004B escavatore gommato o cingolato da 30 a 60 kW",4.0,0
+MEZ-GEHL,Gehl V275 con costipatore (kit Industria 4.0),"minipala 3,7 t",proprieta,44.47,"Prezzario Campania, AT.E.01.009 escavatore bobcat (minipala compatta)",6.0,1
+MEZ-ES12,Eurocomach ES12ZT4 con benna miscelatrice,"miniescavatore 1,2 t",proprieta,16.64,"Regione Siciliana 2024, AT24_N188 miniescavatore 2 t, senza operatore (classe più vicina; nel Prezzario Campania manca la classe sotto i 30 kW)",1.5,0
+MEZ-GE8,Gruppo elettrogeno 8 kVA,attrezzatura,proprieta,12.51,"Regione Siciliana 2024, AT24_N30 gruppo elettrogeno 10/11 kVA, senza operatore (nel Prezzario Campania l'energia è fornitura generale di cantiere)",1.2,0

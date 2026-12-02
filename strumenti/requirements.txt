@@ -1,0 +1,3 @@
+# solo per gli strumenti di estrazione dai PDF (non servono per avviare il prototipo)
+pdfplumber>=0.11
+pillow

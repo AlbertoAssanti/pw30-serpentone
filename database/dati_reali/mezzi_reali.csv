@@ -1,0 +1,16 @@
+data,mezzo,ore_disponibili,ore_lavoro,litri,fonte
+2026-11-04,MEZ-DAILY,8,1.5,4.5,"rapportino: presenza; ore di lavoro e litri stimati (trasferimenti della squadra e dei materiali)"
+2026-11-05,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-06,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-09,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-09,MEZ-JCB48Z,8,8,32,"rapportino: 8 ore; litri da scheda tecnica (4 l/h)"
+2026-11-10,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-10,MEZ-JCB48Z,8,4,16,rapportino: 4 ore
+2026-11-11,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-12,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-19,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-20,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-23,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-23,MEZ-JCB48Z,8,8,32,rapportino: 8 ore
+2026-11-24,MEZ-DAILY,8,1.5,4.5,stima come sopra
+2026-11-24,MEZ-JCB48Z,8,6,24,rapportino: 6 ore

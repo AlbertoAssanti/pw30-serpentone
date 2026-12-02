@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="552" viewBox="0 0 640 552">
+<title>D3 – Casi d'uso</title>
+<defs>
+  <marker id="freccia" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0,0.8 L10,5 L0,9.2 z" fill="#1b1c1d"/></marker>
+  <marker id="freccia_p" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0,0.8 L10,5 L0,9.2 z" fill="#1f6fb2"/></marker>
+  <marker id="aperta" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0.5,0.8 L9.4,5 L0.5,9.2" fill="none" stroke="#1b1c1d" stroke-width="1.1"/></marker>
+  <marker id="aperta_g" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0.5,0.8 L9.4,5 L0.5,9.2" fill="none" stroke="#55595c" stroke-width="1.1"/></marker>
+</defs>
+<rect width="640" height="552" fill="#ffffff"/>
+<text x="14.00" y="25.00" font-family="TeX Gyre Adventor" font-size="14" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Casi d'uso</text>
+<rect x="150.00" y="40.00" width="476.00" height="464.00" rx="0" fill="#f3f3f1" stroke="#1b1c1d" stroke-width="1.6" />
+<text x="162.00" y="58.00" font-family="Gillius ADF" font-size="10.5" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Piattaforma di monitoraggio del Serpentone</text>
+<ellipse cx="262.00" cy="94.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="228.54" y="92.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC1</text>
+<text x="248.93" y="92.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Registrare il</text>
+<text x="262.00" y="103.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">rapportino giornaliero</text>
+<ellipse cx="262.00" cy="152.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="217.77" y="150.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC3</text>
+<text x="240.34" y="150.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Importare i costi</text>
+<text x="262.00" y="161.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">dal gestionale (CSV)</text>
+<ellipse cx="262.00" cy="210.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="221.74" y="208.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC4</text>
+<text x="244.45" y="208.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Registrare SAL</text>
+<text x="262.00" y="219.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">e formulari rifiuti</text>
+<ellipse cx="262.00" cy="268.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="227.40" y="266.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC8</text>
+<text x="250.33" y="266.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Generare lo</text>
+<text x="262.00" y="277.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">scenario simulato</text>
+<ellipse cx="262.00" cy="342.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="212.34" y="345.60" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC6</text>
+<text x="235.18" y="345.60" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Gestire le anomalie</text>
+<ellipse cx="262.00" cy="400.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="230.48" y="398.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC7</text>
+<text x="252.58" y="398.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Modificare</text>
+<text x="262.00" y="409.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">parametri e soglie</text>
+<ellipse cx="262.00" cy="458.00" rx="93.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="224.78" y="456.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC5</text>
+<text x="247.25" y="456.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Consultare la</text>
+<text x="262.00" y="467.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">dashboard e filtrare</text>
+<ellipse cx="520.00" cy="94.00" rx="88.00" ry="18.00" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.4"/>
+<text x="468.48" y="92.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">UC2</text>
+<text x="490.91" y="92.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Segnalare un evento</text>
+<text x="520.00" y="103.20" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">di sicurezza</text>
+<ellipse cx="520.00" cy="210.00" rx="84.00" ry="25.00" fill="#ffffff" stroke="#b5432f" stroke-width="2.2"/>
+<text x="486.81" y="202.40" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#b5432f" text-anchor="start" style="font-variant-ligatures:none">UC9</text>
+<text x="509.69" y="202.40" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Calcolare e</text>
+<text x="520.00" y="213.60" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">storicizzare i KPI</text>
+<text x="520.00" y="224.80" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">e le anomalie</text>
+<circle cx="70.00" cy="76.00" r="6.50" fill="#ffffff" stroke="#1b1c1d" stroke-width="0.9"/>
+<line x1="70.00" y1="82.50" x2="70.00" y2="100.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="59.00" y1="89.00" x2="81.00" y2="89.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="100.00" x2="61.00" y2="113.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="100.00" x2="79.00" y2="113.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<text x="70.00" y="126.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">Capocantiere</text>
+<circle cx="70.00" cy="280.00" r="6.50" fill="#ffffff" stroke="#1b1c1d" stroke-width="0.9"/>
+<line x1="70.00" y1="286.50" x2="70.00" y2="304.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="59.00" y1="293.00" x2="81.00" y2="293.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="304.00" x2="61.00" y2="317.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="304.00" x2="79.00" y2="317.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<text x="70.00" y="330.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">Ufficio</text>
+<text x="70.00" y="341.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">gestionale</text>
+<circle cx="70.00" cy="430.00" r="6.50" fill="#ffffff" stroke="#1b1c1d" stroke-width="0.9"/>
+<line x1="70.00" y1="436.50" x2="70.00" y2="454.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="59.00" y1="443.00" x2="81.00" y2="443.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="454.00" x2="61.00" y2="467.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<line x1="70.00" y1="454.00" x2="79.00" y2="467.00" stroke="#1b1c1d" stroke-width="0.9" fill="none"/>
+<text x="70.00" y="480.00" font-family="Gillius ADF" font-size="9.6" font-weight="400" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">Direzione</text>
+<line x1="83.00" y1="90.00" x2="169.00" y2="94.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="152.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="210.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="268.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="342.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="400.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="294.00" x2="169.00" y2="458.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="83.00" y1="444.00" x2="169.00" y2="458.00" stroke="#1b1c1d" stroke-width="1.1" fill="none"/>
+<line x1="432.00" y1="94.00" x2="355.00" y2="94.00" stroke="#1b1c1d" stroke-width="1.0" fill="none" stroke-dasharray="4 3" marker-end="url(#aperta)"/>
+<rect x="376.40" y="83.19" width="34.20" height="9.54" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="393.50" y="90.00" font-family="Gillius ADF" font-size="8.3" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">«extend»</text>
+<line x1="298.77" y1="110.53" x2="473.63" y2="189.15" stroke="#1b1c1d" stroke-width="1.0" fill="none" stroke-dasharray="4 3" marker-end="url(#aperta)"/>
+<rect x="372.00" y="141.61" width="35.40" height="9.54" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="389.70" y="148.42" font-family="Gillius ADF" font-size="8.3" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">«include»</text>
+<line x1="322.68" y1="165.64" x2="452.97" y2="194.93" stroke="#1b1c1d" stroke-width="1.0" fill="none" stroke-dasharray="4 3" marker-end="url(#aperta)"/>
+<rect x="370.12" y="170.48" width="35.40" height="9.54" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="387.83" y="177.29" font-family="Gillius ADF" font-size="8.3" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">«include»</text>
+<line x1="355.00" y1="210.00" x2="436.00" y2="210.00" stroke="#1b1c1d" stroke-width="1.0" fill="none" stroke-dasharray="4 3" marker-end="url(#aperta)"/>
+<rect x="377.80" y="199.19" width="35.40" height="9.54" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="395.50" y="206.00" font-family="Gillius ADF" font-size="8.3" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">«include»</text>
+<line x1="322.68" y1="254.36" x2="452.97" y2="225.07" stroke="#1b1c1d" stroke-width="1.0" fill="none" stroke-dasharray="4 3" marker-end="url(#aperta)"/>
+<rect x="370.12" y="229.91" width="35.40" height="9.54" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="387.83" y="236.71" font-family="Gillius ADF" font-size="8.3" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">«include»</text>
+<rect x="412.00" y="312.00" width="200.00" height="82.00" rx="0" fill="#ffffff" stroke="#1b1c1d" stroke-width="1.0" />
+<path d="M600,312 L612,324" stroke="#1b1c1d" stroke-width="1.0" fill="none"/>
+<text x="420.00" y="326.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">UC9 non ha un attore. Lo esegue il</text>
+<text x="420.00" y="337.20" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">sistema ogni volta che entrano dati</text>
+<text x="420.00" y="348.40" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">nuovi (rapportino, costi, SAL,</text>
+<text x="420.00" y="359.60" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">formulari, scenario simulato).</text>
+<text x="420.00" y="370.80" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">UC2 si apre dal rapportino solo</text>
+<text x="420.00" y="382.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">quando c’è un evento.</text>
+<line x1="512.00" y1="312.00" x2="520.00" y2="235.00" stroke="#1b1c1d" stroke-width="0.8" fill="none" stroke-dasharray="2 2"/>
+<text x="162.00" y="495.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Il gestionale aziendale non dialoga con la piattaforma: l’ufficio ne esporta i costi in un file CSV (UC3).</text>
+<text x="14.00" y="542.00" font-family="Gillius ADF" font-size="8.5" font-weight="700" fill="#b5432f" text-anchor="start" style="font-variant-ligatures:none">D3</text>
+<text x="32.53" y="542.00" font-family="Gillius ADF" font-size="8.5" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Casi d'uso</text>
+</svg>

@@ -1,0 +1,15 @@
+data,voce,quantita,ore_uomo,fonte_quantita
+2026-11-05,32,280.00,48,reale: voce completata in due giorni (553,11 m2); ripartizione tra i giorni in proporzione alle ore
+2026-11-06,32,273.11,48,reale: completamento della voce 32
+2026-11-09,38,1200,32,stima: profili angolari 80x80 rimossi lungo la scalinata (circa 9 kg/m); 16 h di pulizia non a computo
+2026-11-10,38,600,24,stima: profili angolari 60x60x5 (circa 4,5 kg/m); 24 h di pulizia non a computo
+2026-11-11,47,14.0,48,stima: 750 kg di malta R4 a circa 36 kg/m2 (2 cm) = 21 m2 in due giorni
+2026-11-12,47,7.0,24,stima: completa i 21 m2
+2026-11-19,101,0.60,24,stima: 85 sacchi da 25 kg = circa 0,92 m3 di malta in due giorni
+2026-11-20,101,0.32,16,stima: completa gli 0,92 m3; 8 h per i parapetti (oneri della sicurezza)
+2026-11-23,102,17.5,16,stima: 15 sacchi da 25 kg a circa 21 kg/m2 (1,5 cm)
+2026-11-23,31,6.8,40,reale: soletta del tratto 15-16 (13,6 m3) demolita in due giorni
+2026-11-24,102,17.5,16,stima: altri 15 sacchi
+2026-11-24,31,6.8,16,reale: completamento della soletta
+2026-11-24,56,13.6,16,stima: materiale della soletta accantonato in sito a mano (scarriolatura)
+2026-11-24,33,3.0,8,stima: pulizia del fondo canale nel tratto demolito

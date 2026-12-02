@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500">
+<title>D1 – Architettura del sistema</title>
+<defs>
+  <marker id="freccia" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0,0.8 L10,5 L0,9.2 z" fill="#1b1c1d"/></marker>
+  <marker id="freccia_p" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0,0.8 L10,5 L0,9.2 z" fill="#1f6fb2"/></marker>
+  <marker id="aperta" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0.5,0.8 L9.4,5 L0.5,9.2" fill="none" stroke="#1b1c1d" stroke-width="1.1"/></marker>
+  <marker id="aperta_g" viewBox="0 0 10 10" refX="9.4" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M0.5,0.8 L9.4,5 L0.5,9.2" fill="none" stroke="#55595c" stroke-width="1.1"/></marker>
+</defs>
+<rect width="640" height="500" fill="#ffffff"/>
+<rect x="14.00" y="50.00" width="178.00" height="362.00" rx="0" fill="#f1f3f5" stroke="none" stroke-width="0" />
+<text x="23.00" y="68.00" font-family="TeX Gyre Adventor" font-size="13" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Ingresso</text>
+<rect x="198.00" y="50.00" width="262.00" height="186.00" rx="0" fill="#f6f3ec" stroke="none" stroke-width="0" />
+<text x="207.00" y="68.00" font-family="TeX Gyre Adventor" font-size="13" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Elaborazione</text>
+<text x="294.38" y="68.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" font-style="italic" style="font-variant-ligatures:none">server Flask</text>
+<rect x="198.00" y="242.00" width="262.00" height="170.00" rx="0" fill="#eef3ee" stroke="none" stroke-width="0" />
+<text x="207.00" y="260.00" font-family="TeX Gyre Adventor" font-size="13" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Memoria</text>
+<rect x="466.00" y="50.00" width="160.00" height="362.00" rx="0" fill="#f4eff5" stroke="none" stroke-width="0" />
+<text x="475.00" y="68.00" font-family="TeX Gyre Adventor" font-size="13" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Uscita</text>
+<text x="518.83" y="68.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" font-style="italic" style="font-variant-ligatures:none">browser</text>
+<text x="14.00" y="26.00" font-family="TeX Gyre Adventor" font-size="16" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Le linee dei dati</text>
+<polyline points="36.0,128.0 290.0,128.0 290.0,320.0" fill="none" stroke="#1f6fb2" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="36.0,206.0 246.0,206.0 276.0,176.0 276.0,131.0" fill="none" stroke="#9a9da0" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<polyline points="36.0,322.0 272.0,322.0" fill="none" stroke="#5b8a1f" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="36.0,388.0 220.0,388.0 272.0,336.0 272.0,336.0" fill="none" stroke="#c98a00" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="360.0,329.0 424.0,329.0 424.0,184.0 404.0,164.0 364.0,164.0 344.0,184.0 344.0,320.0" fill="none" stroke="#b5432f" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="312.0,320.0 312.0,128.0 492.0,128.0 492.0,302.0" fill="none" stroke="#7a3f96" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="36.0" y1="122.0" x2="36.0" y2="134.0" stroke="#1f6fb2" stroke-width="4.6"/>
+<line x1="36.0" y1="316.0" x2="36.0" y2="328.0" stroke="#5b8a1f" stroke-width="4.6"/>
+<line x1="36.0" y1="382.0" x2="36.0" y2="394.0" stroke="#c98a00" stroke-width="4.6"/>
+<line x1="36" y1="200" x2="36" y2="212" stroke="#9a9da0" stroke-width="4.6"/>
+<line x1="424.0" y1="214.0" x2="418.0" y2="214.0" stroke="#b5432f" stroke-width="4.6" stroke-linecap="butt"/>
+<line x1="390.0" y1="164.0" x2="390.0" y2="158.0" stroke="#b5432f" stroke-width="4.6" stroke-linecap="butt"/>
+<line x1="492.0" y1="182.0" x2="498.0" y2="182.0" stroke="#7a3f96" stroke-width="4.6" stroke-linecap="butt"/>
+<line x1="492.0" y1="222.0" x2="498.0" y2="222.0" stroke="#7a3f96" stroke-width="4.6" stroke-linecap="butt"/>
+<line x1="492.0" y1="262.0" x2="498.0" y2="262.0" stroke="#7a3f96" stroke-width="4.6" stroke-linecap="butt"/>
+<line x1="486.0" y1="302.0" x2="498.0" y2="302.0" stroke="#7a3f96" stroke-width="4.6"/>
+<rect x="483.0" y="119.0" width="18.0" height="18.0" rx="9.0" fill="#ffffff" stroke="#1b1c1d" stroke-width="2.4"/>
+<rect x="276.0" y="117.0" width="52.0" height="22.0" rx="11.0" fill="#ffffff" stroke="#1b1c1d" stroke-width="2.4"/>
+<rect x="268.0" y="316.0" width="96.0" height="26.0" rx="13.0" fill="#ffffff" stroke="#1b1c1d" stroke-width="2.4"/>
+<text x="32.00" y="102.00" font-family="Gillius ADF" font-size="10.2" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Rapportino digitale</text>
+<text x="32.00" y="113.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">dal telefono del capocantiere</text>
+<text x="32.00" y="180.00" font-family="Gillius ADF" font-size="10.2" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Telematica dei mezzi</text>
+<text x="32.00" y="191.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">kit Industria 4.0 e satellitari</text>
+<text x="32.00" y="296.00" font-family="Gillius ADF" font-size="10.2" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Importatore dati reali</text>
+<text x="32.00" y="307.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">computo, costi, SAL, formulari, DDT</text>
+<text x="32.00" y="362.00" font-family="Gillius ADF" font-size="10.2" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Generatore dati simulati</text>
+<text x="32.00" y="373.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">proiezione, seme fisso</text>
+<text x="302.00" y="132.50" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">API REST</text>
+<text x="336.00" y="113.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">18 servizi, HTTP e JSON</text>
+<text x="266.00" y="162.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="end" font-style="italic" style="font-variant-ligatures:none">verifica i dati</text>
+<text x="266.00" y="172.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="end" font-style="italic" style="font-variant-ligatures:none">prima di salvarli</text>
+<text x="316.00" y="333.00" font-family="Gillius ADF" font-size="9.6" font-weight="700" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">Database SQLite</text>
+<text x="338.00" y="355.00" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="middle" style="font-variant-ligatures:none">20 tabelle: anagrafiche, rilevazioni,</text>
+<text x="338.00" y="365.50" font-family="Gillius ADF" font-size="8.6" font-weight="400" fill="#55595c" text-anchor="middle" style="font-variant-ligatures:none">economia e ambiente, risultati</text>
+<text x="414.00" y="210.00" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="end" style="font-variant-ligatures:none">Calcolo dei</text>
+<text x="414.00" y="220.50" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="end" style="font-variant-ligatures:none">KPI e semafori</text>
+<text x="414.00" y="231.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="end" style="font-variant-ligatures:none">15 indicatori</text>
+<text x="390.00" y="150.00" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="middle" style="font-variant-ligatures:none">Rilevazione anomalie</text>
+<text x="384.00" y="282.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">salva lo storico</text>
+<text x="384.00" y="292.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">e le anomalie</text>
+<text x="482.00" y="104.00" font-family="Gillius ADF" font-size="10.2" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Dashboard web</text>
+<text x="506.00" y="131.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">grafici, filtri, semafori</text>
+<text x="506.00" y="132.00" font-family="Gillius ADF" font-size="8" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none"></text>
+<text x="504.00" y="185.40" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Produzione e mezzi</text>
+<text x="504.00" y="195.60" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">KPI 1–8</text>
+<text x="504.00" y="225.40" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Commessa</text>
+<text x="504.00" y="235.60" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">KPI 9–11</text>
+<text x="504.00" y="265.40" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Sostenibilità e persone</text>
+<text x="504.00" y="275.60" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">KPI 12–15</text>
+<text x="504.00" y="305.40" font-family="Gillius ADF" font-size="9.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Anomalie e rapportino</text>
+<text x="504.00" y="315.60" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">schede 4 e 5</text>
+<text x="150.00" y="123.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#1f6fb2" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">POST</text>
+<text x="400.00" y="123.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#7a3f96" text-anchor="middle" font-style="italic" style="font-variant-ligatures:none">GET, JSON</text>
+<line x1="14" y1="432" x2="36" y2="432" stroke="#1f6fb2" stroke-width="4.6" stroke-linecap="round"/>
+<text x="42.00" y="430.50" font-family="Gillius ADF" font-size="8.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Linea 1</text>
+<text x="42.00" y="440.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Rapportino</text>
+<line x1="96.3625" y1="432" x2="118.3625" y2="432" stroke="#5b8a1f" stroke-width="4.6" stroke-linecap="round"/>
+<text x="124.36" y="430.50" font-family="Gillius ADF" font-size="8.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Linea 2</text>
+<text x="124.36" y="440.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Dati reali</text>
+<line x1="171.325" y1="432" x2="193.325" y2="432" stroke="#c98a00" stroke-width="4.6" stroke-linecap="round"/>
+<text x="199.32" y="430.50" font-family="Gillius ADF" font-size="8.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Linea 3</text>
+<text x="199.32" y="440.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Proiezione</text>
+<line x1="250.9578125" y1="432" x2="272.9578125" y2="432" stroke="#b5432f" stroke-width="4.6" stroke-linecap="round"/>
+<text x="278.96" y="430.50" font-family="Gillius ADF" font-size="8.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Linea 4</text>
+<text x="278.96" y="440.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Ricalcolo (circolare)</text>
+<line x1="360.7953125" y1="432" x2="382.7953125" y2="432" stroke="#7a3f96" stroke-width="4.6" stroke-linecap="round"/>
+<text x="388.80" y="430.50" font-family="Gillius ADF" font-size="8.4" font-weight="700" fill="#1b1c1d" text-anchor="start" style="font-variant-ligatures:none">Linea 5</text>
+<text x="388.80" y="440.50" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Consultazione</text>
+<line x1="14" y1="456" x2="36" y2="456" stroke="#9a9da0" stroke-width="4.6" stroke-dasharray="6 5" stroke-linecap="round"/>
+<text x="42.00" y="459.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">in costruzione, non ancora nel prototipo</text>
+<rect x="300.0" y="449.0" width="22.0" height="14.0" rx="7.0" fill="#ffffff" stroke="#1b1c1d" stroke-width="2.4"/>
+<text x="328.00" y="459.00" font-family="Gillius ADF" font-size="8.4" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">interscambio, dove passano più linee</text>
+<text x="14.00" y="490.00" font-family="Gillius ADF" font-size="8.5" font-weight="700" fill="#b5432f" text-anchor="start" style="font-variant-ligatures:none">D1</text>
+<text x="30.60" y="490.00" font-family="Gillius ADF" font-size="8.5" font-weight="400" fill="#55595c" text-anchor="start" style="font-variant-ligatures:none">Architettura del sistema</text>
+</svg>

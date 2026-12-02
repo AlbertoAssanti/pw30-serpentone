@@ -1,0 +1,8 @@
+codice,qualifica,mansione,costo_orario,fonte_costo,note
+Operaio 1,specializzato,conduttore di mezzi d'opera,30.81,prezzario,qualifica non indicata come livello: assimilato a specializzato (stima da confermare)
+Operaio 2,specializzato,operaio di 3 livello,30.81,prezzario,
+Operaio 3,tecnico,assistente tecnico di cantiere,33.0,stima,"nessuna voce nel Prezzario: estrapolazione dai tre livelli operai, da sostituire con le tabelle ministeriali"
+Operaio 4,comune,manovale,25.68,prezzario,
+Operaio 5,qualificato,operaio qualificato,28.62,prezzario,
+Operaio 6,specializzato,operaio di 3 livello,30.81,prezzario,
+Operaio 7,comune,non indicata nel gestionale,25.68,stima,"qualifica mancante: ipotesi prudente di operaio comune, da confermare"

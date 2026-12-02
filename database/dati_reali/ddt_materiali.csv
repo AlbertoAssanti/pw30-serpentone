@@ -1,0 +1,48 @@
+data_documento,tipo_documento,fornitore,documento,articolo,categoria,um,quantita,prezzo_unitario,importo,data_arrivo_o_uso,lavorazione_collegata,note,fonte_dato,costo_nel_gestionale
+2026-03-11,DDT,Fornitore B,D9,Monoblocco prefabbricato ad uso ufficio di cantiere,impianto di cantiere,pz,1,3640.0,3640.0,2026-03-11,accantieramento (rapportino 11/03),box recuperato e portato in deposito l'08/06 (rapportino),gestionale,si
+2026-06-08,DDT,Fornitore F,D10,Prodotto in sacchi per calcestruzzo (da identificare),materiale,kg,30,6.0,180.0,2026-06-08,consegnato al subappaltatore (rapportino 08/06),,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Pennarelli,attrezzatura minuta,pz,3,2.5,7.5,2026-11-04,impianto e delimitazione di cantiere,consegnato il giorno della ripresa: delimitazione dell'area di stoccaggio (rapportino 04/11),gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Dischi per ferro 230 mm,attrezzatura minuta,pz,5,2.3,11.5,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Catena,materiale,nr,0.5,0.0,0.0,2026-11-04,impianto e delimitazione di cantiere,prezzo 0 nel gestionale,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Tappi di protezione per ferri di ripresa,sicurezza (DPI),nr,20,0.18,3.6,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Dischi per marmo 230 mm,attrezzatura minuta,nr,2,2.0,4.0,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Doppiometri,attrezzatura minuta,nr,2,5.5,11.0,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Matite da muratore,attrezzatura minuta,nr,5,0.9,4.5,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Buste per rifiuti,materiale,pz,1,3.0,3.0,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Rete di delimitazione del cantiere,sicurezza (DPI),pz,1,0.0,0.0,2026-11-04,impianto e delimitazione di cantiere,prezzo 0 nel gestionale,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Guanti da lavoro,sicurezza (DPI),nr,2,3.0,6.0,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-04,DDT,Fornitore A,D8,Vernice spray per tracciamento,attrezzatura minuta,pz,3,2.9,8.7,2026-11-04,impianto e delimitazione di cantiere,,gestionale,si
+2026-11-07,DDT,Fornitore C,D1,Malta tixotropica fibrorinforzata classe R4 (sacchi 25 kg),materiale,kg,750,,,2026-11-09,risanamento cls (voce 47),"annotato ""integrare nel rapportino del 09/11""; utilizzo nei rapportini 11-12/11",cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Malta passivante per ferri (confezioni 5 kg),materiale,kg,15,,,2026-11-09,risanamento cls (voce 47),,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Spazzola per ferro,attrezzatura minuta,pz,2,,,2026-11-09,risanamento cls (voce 47),,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Pennelli ovalini,attrezzatura minuta,pz,2,,,2026-11-09,risanamento cls (voce 47),,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Intonaco premiscelato fibrorinforzato REI 120 (sacchi 25 kg),materiale,sacchi,20,,,2026-11-09,intonaco (V2 variante),consegnato due settimane prima dell'uso,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,"Guide a T per intonaco (barre 2,8 m)",materiale,m,140,,,2026-11-09,intonaco (V2 variante),,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Dischi abrasivi per ferro 230 mm,attrezzatura minuta,pz,10,,,2026-11-09,demolizioni e tagli,,cartaceo,no
+2026-11-07,DDT,Fornitore C,D1,Mascherine FFP2,sicurezza (DPI),pz,10,,,2026-11-09,sicurezza,dispositivi di protezione individuale,cartaceo,no
+2026-11-09,fattura,Fornitore D,D11,Occhiali di protezione,sicurezza (DPI),pz,2,5.62,11.24,2026-11-09,sicurezza,,gestionale,si
+2026-11-17,DDT,Fornitore C,D2,Malta tixotropica fibrorinforzata classe R4 (sacchi 25 kg),materiale,kg,750,,,2026-11-17,risanamento cls (voce 47),nessun risanamento nei rapportini 18-24/11: materiale in giacenza,cartaceo,no
+2026-11-17,DDT,Fornitore C,D2,Malta passivante per ferri (confezioni 5 kg),materiale,kg,15,,,2026-11-17,risanamento cls (voce 47),in giacenza,cartaceo,no
+2026-11-17,DDT,Fornitore C,D2,Pennello ovalino,attrezzatura minuta,pz,1,,,2026-11-17,risanamento cls (voce 47),,cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Malta cementizia fibrorinforzata per rinforzo di pavimenti (sacchi),materiale,sacchi,84,,,2026-11-19,rinforzo piani di riposo (V1 variante),"rapportino 19/11: ""85"" con unità ""m"" = sacchi (riscontro con il DDT)",cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Tavole di legno da 4 m (mezzanelle),materiale,m3,1.12,,,2026-11-19,casseratura piani di riposo,,cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Disarmante (latta 22 kg),materiale,nr,1,,,2026-11-19,casseratura piani di riposo,,cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Chiodi (2 pacchi),materiale,nr,2,,,2026-11-19,casseratura piani di riposo,,cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Premiscelato in sacchi,materiale,sacchi,30,,,2026-11-18,da attribuire,con pedana,cartaceo,no
+2026-11-17,DDT,Fornitore B,D3,Rotella metrica 50 m,attrezzatura minuta,pz,1,,,2026-11-18,generale,,cartaceo,no
+2026-11-17,fattura,Fornitore D,D4,Smalto (confezione),attrezzatura minuta,conf,0.53,30.96,16.41,2026-11-17,generale,stesso documento della fattura cartacea: registrato una sola volta,cartaceo e gestionale,si
+2026-11-17,fattura,Fornitore D,D4,Ruota in gomma girevole,attrezzatura minuta,pz,2,8.66,17.32,2026-11-17,generale,,cartaceo e gestionale,si
+2026-11-17,fattura,Fornitore D,D4,Ruota in gomma fissa 80 mm,attrezzatura minuta,pz,2,4.16,8.32,2026-11-17,generale,,cartaceo e gestionale,si
+2026-11-17,fattura,Fornitore D,D4,Pennello piatto 50 mm,attrezzatura minuta,pz,1,2.19,2.19,2026-11-17,generale,,cartaceo e gestionale,si
+2026-11-17,proforma,Fornitore E,D5,"Travetti in c.a.p. 1,80 m",materiale,pz,65,5.13,333.45,,solaio (voce 42),"ordine, non ancora consegnato",cartaceo,no
+2026-11-17,proforma,Fornitore E,D5,Maggiorazione travetti fuori serie,materiale,m,117,0.2,23.4,,solaio (voce 42),,cartaceo,no
+2026-11-17,proforma,Fornitore E,D5,Listelli in legno,materiale,pz,16,1.5,24.0,,solaio (voce 42),,cartaceo,no
+2026-11-17,proforma,Fornitore E,D5,Pignatte H 20,materiale,pz,525,1.9,997.5,,solaio (voce 42),"65 travetti x 1,80 m a interasse 0,50 m = circa 58 m2 di solaio",cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,Filo cotto a matassina,materiale,nr,20,,,2026-11-20,parapetti e legature (sicurezza),rapportino 20/11 rimanda a questo DDT,cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,"Cemento 32,5 in sacchi",materiale,q,0.5,,,2026-11-20,rinforzo piani di riposo (V1 variante),,cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,Secchi antinfortunistici,sicurezza (DPI),nr,3,,,2026-11-20,sicurezza,,cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,Telo occhiellato 3x2 m,materiale,nr,1,,,2026-11-20,protezione,,cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,Tubo trasparente diam. 10 (livella ad acqua),attrezzatura minuta,m,30,,,2026-11-20,livellamento,,cartaceo,no
+2026-11-20,DDT,Fornitore A,D6,Lucchetto,attrezzatura minuta,nr,1,,,2026-11-20,chiusura area di cantiere,,cartaceo,no
+2026-11-23,DDT,Fornitore A,D7,Intonaco premiscelato fibrato grigio (sacchi 25 kg),materiale,sacchi,30,,,2026-11-23,intonaco rustico (V2 variante),"rapportini 23 e 24/11: ""15"" + ""15"" = 30 sacchi (riscontro con il DDT)",cartaceo,no
+2026-11-23,DDT,Fornitore A,D7,Pedana,materiale,nr,1,,,2026-11-23,intonaco rustico (V2 variante),,cartaceo,no

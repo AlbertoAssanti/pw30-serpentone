@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+database/*.db
+database/*.db-journal
+test/*.db
+test/esiti_test_api.json
+strumenti/privato/
